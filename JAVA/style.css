@@ -1,0 +1,206 @@
+:root {
+    --hside: 56mm;
+    --white: #e6e6e6;
+    --grey: #999999;
+    --black: #4d4d4d;
+    --red: #c6242a;
+    --ruby: #921a1f;
+}
+
+body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0mm;
+    padding: 20mm;
+    color: var(--black)
+}
+
+div.section {
+    width: 100%;
+}
+
+div.section div.table {
+    display: table;
+    width: 100%;
+}
+
+div.section div.table div.cell {
+    display: table-cell;
+}
+
+.icon {
+    display: inline-block;
+    width: 6mm;
+    margin: 0mm -1mm 0mm 1mm;
+    padding: 0mm 0mm 0mm 1mm;
+    text-align: center;
+    align-items: center;
+}
+
+.head {
+    width: calc(210mm - 4mm - var(--hside)); 
+    vertical-align: middle;
+}
+
+.head h1 {
+    margin: 1mm;
+    padding: 1mm;
+    font-size: 18pt;
+    text-align: center;
+    line-height: 20pt;
+}
+
+.head p {
+    margin: 1mm;
+    padding: 1mm;
+    font-size: 12pt;
+    text-align: center;
+    line-height: 14pt;
+}
+
+.hside {
+    width: var(--hside);
+}
+
+.info {
+    margin: 0mm;
+    padding: 0mm;
+    list-style: none;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.info li {
+    margin: 0mm;
+    padding: 0mm;
+    font-size: 10pt;
+    text-align: right;
+    text-decoration: none;
+}
+
+.subtitle {
+    vertical-align: middle;
+    font-weight: 600;
+    text-align: center;
+}
+
+.resume {
+    margin: 0mm;
+    padding: 0mm;
+    font-size: 11pt;
+    line-height: 16pt;
+    text-align: justify;
+    text-justify: distribute-all-lines;
+}
+
+.emp {
+    margin: 0mm 0mm 1mm 0mm;
+    padding: 0mm 0mm;
+    font-size: 12pt;
+    line-height: 12pt;
+    text-align: justify;
+    text-justify: distribute-all-lines;
+}
+
+.emp span {
+    margin: 0mm 0mm 1mm 0mm;
+    padding: 0mm;
+    font-size: 12pt;
+    font-weight: 400;
+    line-height: 12pt;
+    text-align: justify;
+    text-justify: distribute-all-lines;
+}
+
+.emptime {
+    margin: 0mm 0mm 1mm 0mm;
+    padding: 0mm 0mm 1mm 0mm;
+    font-size: 12pt;
+    line-height: 12pt;
+    text-align: justify;
+    text-justify: distribute-all-lines;
+}
+
+.empdesc {
+    margin: 0mm;
+    padding: 0mm;
+    font-size: 12pt;
+    line-height: 14.5pt;
+    text-align: justify;
+    text-justify: distribute-all-lines;
+}
+
+.w20 {
+    width: 20%;
+}
+
+.w33 {
+    width: 33%;
+}
+
+.w34 {
+    width: 34%;
+}
+
+.w80 {
+    width: 80%;
+}
+
+.mp0 {
+    margin: 0mm;
+    padding: 0mm;
+}
+
+.mp1 {
+    margin: 1mm;
+    padding: 1mm;
+}
+
+.mp01 {
+    margin: 0mm 1mm;
+    padding: 0mm 1mm;
+}
+
+.mp10 {
+    margin: 1mm 0mm;
+    padding: 1mm 0mm;
+}
+
+.botLineLight {
+    border-bottom: 1px solid var(--grey);
+}
+
+.tail {
+    margin: 0mm;
+    padding: 0mm;
+    font-size: 10pt;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+#HEAD, #XPRO, #ACADEMY {
+    border-bottom: 1px solid var(--black);
+}
+
+#RESUME {
+    border-bottom: 2px solid var(--black);
+}
+
+#TAIL {
+    position: absolute;
+    top: 277mm;
+    width: 170mm;
+    border-top: 2px solid var(--black);
+}
