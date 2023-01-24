@@ -11,7 +11,7 @@ body {
     width: 210mm;
     height: 297mm;
     margin: 0mm;
-    padding: 20mm;
+    padding: 15mm;
     color: var(--black)
 }
 
@@ -201,6 +201,6 @@ div.section div.table div.cell {
 #TAIL {
     position: absolute;
     top: 277mm;
-    width: 170mm;
+    width: 180mm;
     border-top: 2px solid var(--black);
 }
