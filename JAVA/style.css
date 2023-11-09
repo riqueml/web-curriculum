@@ -87,7 +87,7 @@ div.section div.table div.cell {
 .resume {
     margin: 0mm;
     padding: 0mm;
-    font-size: 11pt;
+    font-size: 10pt;
     line-height: 16pt;
     text-align: justify;
     text-justify: distribute-all-lines;
@@ -96,7 +96,7 @@ div.section div.table div.cell {
 .emp {
     margin: 0mm 0mm 1mm 0mm;
     padding: 0mm 0mm;
-    font-size: 12pt;
+    font-size: 10pt;
     line-height: 12pt;
     text-align: justify;
     text-justify: distribute-all-lines;
@@ -105,7 +105,7 @@ div.section div.table div.cell {
 .emp span {
     margin: 0mm 0mm 1mm 0mm;
     padding: 0mm;
-    font-size: 12pt;
+    font-size: 10pt;
     font-weight: 400;
     line-height: 12pt;
     text-align: justify;
@@ -115,7 +115,7 @@ div.section div.table div.cell {
 .emptime {
     margin: 0mm 0mm 1mm 0mm;
     padding: 0mm 0mm 1mm 0mm;
-    font-size: 12pt;
+    font-size: 10pt;
     line-height: 12pt;
     text-align: justify;
     text-justify: distribute-all-lines;
@@ -124,7 +124,7 @@ div.section div.table div.cell {
 .empdesc {
     margin: 0mm;
     padding: 0mm;
-    font-size: 12pt;
+    font-size: 10pt;
     line-height: 14.5pt;
     text-align: justify;
     text-justify: distribute-all-lines;
