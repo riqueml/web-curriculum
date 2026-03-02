@@ -11,7 +11,7 @@ body {
     width: 210mm;
     height: 297mm;
     margin: 0mm;
-    padding: 15mm;
+    padding: 5mm 10mm;
     color: var(--black)
 }
 
@@ -50,6 +50,14 @@ div.section div.table div.cell {
     line-height: 20pt;
 }
 
+.subtitle h2 {
+    margin: 1mm;
+    padding: 1mm;
+    font-size: 12pt;
+    text-align: center;
+    line-height: 20pt;
+}
+
 .head p {
     margin: 1mm;
     padding: 1mm;
@@ -76,6 +84,23 @@ div.section div.table div.cell {
     font-size: 10pt;
     text-align: right;
     text-decoration: none;
+}
+
+.skills {
+        margin: 0mm !important;
+        padding: 0mm !important;
+        margin-right: 1mm;
+        padding-right: 1mm;
+        list-style: none;
+}
+
+.skills li {
+    margin: 0mm;
+    padding: 0mm;
+    font-size: 10pt;
+    text-align: left;
+    text-decoration: none;
+    list-style-type: none;
 }
 
 .subtitle {
@@ -166,31 +191,12 @@ div.section div.table div.cell {
     padding: 1mm 0mm;
 }
 
-.botLineLight {
-    border-bottom: 1px solid var(--grey);
-}
+.botLineLight { border-bottom: 1px solid var(--grey); }
+.left { text-align: left; }
+.center { text-align: center; }
+.right { text-align: right; }
 
-.tail {
-    margin: 0mm;
-    padding: 0mm;
-    font-size: 10pt;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.left {
-    text-align: left;
-}
-
-.center {
-    text-align: center;
-}
-
-.right {
-    text-align: right;
-}
-
-#HEAD, #XPRO, #ACADEMY {
+#HEAD, #XPRO, #ACADEMY, #SKILLS {
     border-bottom: 1px solid var(--black);
 }
 
@@ -199,8 +205,5 @@ div.section div.table div.cell {
 }
 
 #TAIL {
-    position: absolute;
-    top: 277mm;
-    width: 180mm;
     border-top: 2px solid var(--black);
 }
